@@ -1,40 +1,32 @@
 <div align="center">
 <img src="media/icon.png" width="112" alt="Midnight">
 <h1>Midnight for Mac</h1>
-<p>A black cat or a pink piglet that follows your pointer, plays when you scroll and curls up when you take a break.</p>
-<p><strong><a href="https://github.com/sqyXIU/Midnight/releases/tag/v3.34-preview">Download the Mac preview</a></strong> · <a href="https://github.com/sqyXIU/Midnight/issues">Feedback</a> · <a href="#privacy">Privacy</a></p>
+<p>A black cat that watches your pointer, races to catch up and falls asleep when you take a break.</p>
+<p><strong><a href="https://github.com/sqyXIU/Midnight/releases/download/v3.44-preview/Midnight-3.44-preview.zip">Download Midnight 3.44 for Mac</a></strong> · <a href="https://github.com/sqyXIU/Midnight/releases/tag/v3.44-preview">Release notes</a> · <a href="https://github.com/sqyXIU/Midnight/releases/download/v3.44-preview/Midnight-3.44-preview.zip.sha256">SHA-256</a></p>
 <p>macOS 15 or later · Apple silicon and Intel</p>
-<img src="media/cat.gif" width="265" alt="Black cat demonstrating its chase animation"> <img src="media/piglet.gif" width="265" alt="Pink piglet in motion">
+<img src="media/cat.gif" width="300" alt="Midnight in motion">
 </div>
 
 ## Get started
 
-**Preview 3.34** is ad-hoc signed and has no Apple notarization ticket. macOS may block it. If that happens, wait for a signed and notarized release. Keep your Mac’s security settings enabled.
+This preview is ad-hoc signed and has no Apple notarization ticket. macOS may block it. If that happens, keep your security settings enabled and wait for a notarized release.
 
-1. Download **Midnight-3.34-preview.zip** under Assets and unzip it.
-2. Drag **Midnight.app** into Applications and open it.
-3. Click the **paw in the menu bar** to choose your pet. Midnight leaves your normal pointer in place and clicks pass through the pet.
-
-Move the pointer a little and your pet watches. Move farther and it walks. Sweep across the screen for a sprint. Try a gentle scroll, then a quick one.
+1. Unzip **Midnight-3.44-preview.zip** and drag **Midnight.app** to Applications.
+2. Open Midnight and look for the **cat icon** in the menu bar.
+3. Move your pointer slowly, then quickly. Try a gentle scroll and a fast one. Your usual pointer stays visible and clicks pass through the pet.
 
 ## Make it yours
 
-| From the paw menu | Try this |
-| --- | --- |
-| Animal | Switch between Cat and Pig. |
-| Chase Settings → Presets | Pick Lazy, Playful or Energetic. Tune the speed, distance and turns, then choose Save as Preset. |
-| Scroll Settings | Adjust the roll threshold, speed and direction. |
-| Idle Settings | Change how soon your pet rests and how often it moves. |
-| Pig Appearance | Adjust the fluffy texture and white outline. |
-| Cursor Spacing | Give the pointer more room when you select text or resize a window. |
-| Pause Midnight | Hide your pet until you resume. |
+Turn on **Red Bow**, try **Meow**, or adjust ear twitches, blinks and tail movements in **Idle Settings**.
 
-Use **View Releases** to check for updates. To remove Midnight, quit from the paw menu and move the app to Trash.
+Choose Lazy, Playful or Energetic under **Chase Settings → Presets**. Adjust speed and distance, then choose **Save as Preset**. Use **Cursor Spacing** to leave more room when selecting text. Choose **Pause Midnight** to hide your pet temporarily.
 
-## Privacy
+You can run Midnight alone or alongside [Truffle](https://github.com/sqyXIU/Truffle). Each app has its own settings and quit command. Midnight keeps the combined app’s settings. Truffle copies compatible settings once on first launch.
 
-Midnight runs locally with no account, analytics or automatic network requests. It reacts to pointer movement, cursor shape, mouse buttons, scrolling, app launches and output volume changes. It stores preferences and named presets on your Mac. It does not record keystrokes, screenshots or audio. Opening guide, release or feedback links takes you to GitHub in your browser.
+## Privacy and feedback
 
-## Feedback
+Midnight runs locally without an account or analytics. It reacts to pointer movement, cursor shape, mouse buttons, scrolling, app launches and volume changes. Settings and presets stay on your Mac. Guide and feedback links open GitHub in your browser.
 
-[Report a problem or suggest an idea](https://github.com/sqyXIU/Midnight/issues/new). Include your macOS version, Mac chip, pet and steps to reproduce. Reports are public, so leave out private information.
+[Report an issue](https://github.com/sqyXIU/Midnight/issues/new) with your macOS version, Mac chip and steps to reproduce. Reports are public, so omit personal information.
+
+This repository contains the download guide and previews. The application source is private.
